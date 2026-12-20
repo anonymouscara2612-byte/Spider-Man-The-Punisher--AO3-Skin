@@ -1,4 +1,4 @@
-# Spiderman-Punisher-AO3-Skin
+# Spider-Man-The-Punisher-AO3-Skin
 **How To Add Skin:**
  
 1. Copy the code
